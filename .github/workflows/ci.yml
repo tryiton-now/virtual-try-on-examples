@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 6 * * 1" # Weekly, so an SDK or Next.js release can't break the examples unnoticed.
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        example: [voice-stylist, nextjs-product-page, nextjs-live-try-on, store-mirror]
+    defaults:
+      run:
+        working-directory: examples/${{ matrix.example }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: examples/${{ matrix.example }}/package-lock.json
+      - run: npm ci
+      # The schedule tests the newest SDKs instead of the locked ones.
+      - if: github.event_name == 'schedule'
+        run: npm update tryiton tryiton-live
+      - run: npm run lint
+      - run: npm run build

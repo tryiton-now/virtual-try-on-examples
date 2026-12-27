@@ -113,7 +113,8 @@ browser part is [`tryiton-live`](https://www.npmjs.com/package/tryiton-live), wh
 
 ## Before you go live
 
-- **Protect `POST /api/live-session`.** A session is billed by the second. Add a login or a rate limit.
+- **Protect `POST /api/live-session`.** A session costs 1 credit per 5 seconds. Add a login or a rate
+  limit.
 - **Use your own user ids** as `endUserId` if shoppers sign in. Each shopper gets one stream at a time.
 - **Preparing and switching garments is free.** See
   [live try-on billing](https://docs.tryiton.now/docs/concepts/live-tryon-billing).

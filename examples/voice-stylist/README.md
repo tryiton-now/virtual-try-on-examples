@@ -136,8 +136,8 @@ same file.
 
 ## Before you go live
 
-- **Protect the API routes.** A session is billed by the second and stops after 2 minutes (`MAX_SECONDS`). Changing looks
-  is free. Every sentence is one small request to the LLM. See
+- **Protect the API routes.** A session costs 1 credit per 5 seconds and stops after 2 minutes (`MAX_SECONDS`). Changing
+  looks is free. Every sentence is one small request to the LLM. See
   [live try-on billing](https://docs.tryiton.now/docs/concepts/live-tryon-billing).
 - **Tell shoppers about the microphone.** Some browsers, such as Chrome, send the audio to their own speech service. Say
   so in your privacy policy.

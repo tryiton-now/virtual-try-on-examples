@@ -196,7 +196,8 @@ The webcam video goes from the browser to the media network over WebRTC. It neve
 ## FAQ
 
 **How much does the virtual try-on API cost?** A photo try-on is 1 credit per image, and failed ones are free. Live
-try-on is billed by the second. See [pricing](https://docs.tryiton.now/docs/concepts/credits-and-pricing).
+try-on is 1 credit per 5 seconds. See the
+[price per second](https://docs.tryiton.now/docs/concepts/credits-and-pricing#volume-rates).
 
 **Can I use it without Next.js?** Yes. There are [SDKs](https://docs.tryiton.now/docs/sdks) for Node.js, Python, Go, PHP
 and Ruby, and a [REST API](https://docs.tryiton.now/docs/api-reference). In the browser,

@@ -5,7 +5,7 @@ import { errorResponse, getClient, prepareLook } from "@/lib/tryiton";
 
 const MAX_SECONDS = 120;
 
-/** Start a live session. It costs credits per second, so require a login or a rate limit here before you go live. */
+/** Start a live session. It costs credits while it runs, so require a login or a rate limit here before you go live. */
 export async function POST(request: Request) {
   try {
     const look = fitLook((await request.json()).look);

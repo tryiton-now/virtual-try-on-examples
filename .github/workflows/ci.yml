@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        example: [voice-stylist, nextjs-product-page, nextjs-live-try-on, store-mirror]
+        example: [voice-stylist, nextjs-product-page, nextjs-live-try-on, store-mirror, salon-mirror]
     defaults:
       run:
         working-directory: examples/${{ matrix.example }}

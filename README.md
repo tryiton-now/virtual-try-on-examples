@@ -4,7 +4,7 @@ Open source examples that add AI virtual try-on to an online store or a physical
 photo, or live on their webcam with real-time virtual try-on. Built with the [TryItOn API](https://docs.tryiton.now),
 Next.js, React, TypeScript, Tailwind CSS and [shadcn/ui](https://ui.shadcn.com).
 
-Four examples, from a simple "Try it on" button to an AI stylist you talk to. Each one runs on its own, so copy the one
+Five examples, from a simple "Try it on" button to an AI stylist you talk to. Each one runs on its own, so copy the one
 you need.
 
 | | Example | Use case | Integration style |
@@ -12,6 +12,7 @@ you need.
 | <img src=".github/assets/product-page.webp" width="240" alt="Next.js product page with a virtual try-on button"> | [**Product page**](examples/nextjs-product-page) | "Try it on" button for ecommerce | Simple. Two API routes, photo in and photo out |
 | <img src=".github/assets/live-try-on.webp" width="240" alt="Live virtual try-on in the webcam with a garment picker"> | [**Live try-on**](examples/nextjs-live-try-on) | Virtual fitting room in the webcam | Real time. Switch clothes while the video runs |
 | <img src=".github/assets/store-mirror.webp" width="120" alt="Smart mirror in a fashion store, a shopper tries on a sweater with live virtual try-on"> | [**Store mirror**](examples/store-mirror) | Smart mirror or kiosk in a store | Unattended. One turn per shopper, restarts on its own |
+| <img src=".github/assets/salon-mirror.webp" width="240" alt="AI salon mirror with a brass frame, a client tries on a rose pixie cut with live hairstyle try-on"> | [**Salon mirror**](examples/salon-mirror) | Live hairstyle and hair color try-on in a salon | Unattended. A photo and a prompt per look |
 | <img src=".github/assets/voice-stylist.webp" width="240" alt="AI stylist picks a red dress by voice and shows it in live virtual try-on"> | [**Voice stylist**](examples/voice-stylist) | AI stylist that picks full outfits | Advanced. Speech, an LLM and live outfits |
 
 ---
@@ -188,7 +189,7 @@ The webcam video goes from the browser to the media network over WebRTC. It neve
 | Variable | Required | Purpose |
 |---|---|---|
 | `TRYITON_API_KEY` | All examples | Starts try-ons and live sessions. [Create a key](https://tryiton.now/app/developer) |
-| `MIRROR_ID` | Store mirror | A different id for each screen |
+| `MIRROR_ID` | Store mirror, salon mirror | A different id for each screen |
 | `ANTHROPIC_API_KEY` | Voice stylist, unless you signed in with `ant auth login` | The AI stylist that picks the clothes |
 
 ---
@@ -204,7 +205,8 @@ and Ruby, and a [REST API](https://docs.tryiton.now/docs/api-reference). In the 
 [`tryiton-live`](https://www.npmjs.com/package/tryiton-live) works with any framework or none.
 
 **What can shoppers try on?** Clothing, shoes and accessories. The API also has hairstyles and tattoos. See
-[categories](https://docs.tryiton.now/docs/api-reference/fashion-tryon).
+[categories](https://docs.tryiton.now/docs/api-reference/fashion-tryon). The [salon mirror](examples/salon-mirror) shows
+live hairstyles.
 
 ---
 
@@ -218,5 +220,5 @@ and Ruby, and a [REST API](https://docs.tryiton.now/docs/api-reference). In the 
 
 ## License
 
-[MIT](LICENSE). The product photos and the shoppers in the voice stylist and store mirror pictures are AI-generated and free to
-use.
+[MIT](LICENSE). The product photos and the people in the voice stylist, store mirror and salon mirror examples are
+AI-generated and free to use.
